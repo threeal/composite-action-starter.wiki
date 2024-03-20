@@ -1,2 +1,17 @@
-The Composite Action Starter is a [GitHub repository template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) that provides a minimalistic boilerplate to kickstart your [GitHub composite action](https://github.com/features/actions) project.
-Use this template to initialize your project with predefined file structures and preconfigured settings recommended for a GitHub composite action project.
+A minimalistic [GitHub repository template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) to kickstart your [GitHub composite action](https://github.com/features/actions) project.
+
+## Key Features
+
+- Includes a sample metadata file for a GitHub composite action.
+- Provides a sample workflow file for testing the action.
+- Supports dependency updates with [Dependabot](https://docs.github.com/en/code-security/dependabot).
+
+## Usage
+
+- Create a new repository from this template.
+- Make the following changes to the new repository:
+  - Replace the [LICENSE](LICENSE) file.
+  - Update the content of the [README](README.md) file.
+  - Define the action information and logic in the [action.yaml](action.yaml) file.
+  - Write tests for the action in the [test workflow](.github/workflows/test.yaml) file.
+- Finalize the action and cut the first release.
